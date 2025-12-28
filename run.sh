@@ -2,4 +2,4 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 source .venv/bin/activate
-python script.py "$@"
+python scan_split.py "$@"
